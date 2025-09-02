@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f8cdda, #1d2b64);
+  color: #fff;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container, .message-container {
+  background: rgba(0,0,0,0.5);
+  padding: 30px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 600px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  animation: fadeIn 2s ease-in-out;
+}
+
+input {
+  padding: 10px;
+  margin: 15px 0;
+  border: none;
+  border-radius: 10px;
+  width: 80%;
+  font-size: 1rem;
+}
+
+button {
+  background: #ff6f91;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 20px;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff3f6c;
+  transform: scale(1.05);
+}
+
+.resaltar {
+  color: #ffdde1;
+  font-weight: bold;
+}
+
+.heart {
+  width: 60px;
+  height: 60px;
+  background-color: red;
+  position: relative;
+  margin: 20px auto;
+  transform: rotate(-45deg);
+  animation: latido 1s infinite;
+}
+
+.heart::before, .heart::after {
+  content: "";
+  width: 60px;
+  height: 60px;
+  background-color: red;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.heart::before {
+  top: -30px;
+  left: 0;
+}
+.heart::after {
+  left: 30px;
+  top: 0;
+}
+
+@keyframes latido {
+  0%, 100% { transform: scale(1) rotate(-45deg); }
+  50% { transform: scale(1.2) rotate(-45deg); }
+}
+
+.extra {
+  margin-top: 25px;
+  font-style: italic;
+  color: #ffd6e0;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.volver {
+  margin-top: 20px;
+  background: #6a5acd;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
